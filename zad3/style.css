@@ -1,0 +1,213 @@
+body {
+   margin: 0;
+   padding: 10px;
+   font-family: Arial, sans-serif;
+   color: #2d2d2d;
+   background-color: #f2f2f2;
+}
+
+a {
+    color: #2b5d8c;
+}
+
+
+header {
+   background-color:#2b5d8c;
+   color:white;
+   padding:20px;
+   margin-bottom:15px;
+}
+
+header h1 {
+    margin-top: 0;
+    font-size: 28px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+nav li {
+   margin-bottom: 5px;
+}
+
+nav a {
+   display: block;
+   padding: 8px;
+   color: white;
+   text-decoration: none;
+   border: 1px solid white;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #2b5d8c;
+}
+
+
+section {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #dddddd;
+}
+
+h2 {
+    margin-top: 0;
+    color: #2b5d8c;
+    font-size: 22px;
+    border-bottom: 2px solid #2b5d8c;
+}
+
+h3 {
+    font-size: 17px;
+}
+
+address {
+    font-style: normal;
+}
+
+address ul {
+    list-style: none;
+    padding: 0;
+}
+
+address li {
+    word-wrap: break-word;
+}
+
+article {
+    background-color: #eef3f8;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left: 3px solid #2b5d8c;
+}
+
+article h3 {
+    margin-top: 0;
+}
+
+time {
+    color: #555555;
+}
+
+footer {
+    text-align: center;
+    color: #555555;
+    font-size: 14px;
+}
+
+
+@media (min-width: 768px) {
+    body {
+        max-width: 750px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    nav li {
+        margin: 0 3px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+
+/* Zadanie 3 - elementy interaktywne */
+
+button {
+    padding: 8px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+#przycisk-motyw {
+    background-color: white;
+    color: #2b5d8c;
+    border: 1px solid white;
+}
+
+/* przycisk zwijania sekcji (dodawany w script.js) */
+h2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 5px;
+}
+
+.przycisk-sekcja {
+    background-color: transparent;
+    color: inherit;
+    border: 1px solid;
+}
+
+/* w zwiniętej sekcji widać tylko nagłówek */
+.zwinieta > *:not(h2) {
+    display: none;
+}
+
+.zwinieta h2 {
+    margin-bottom: 0;
+}
+
+#filtr {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 5px;
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #767676;
+}
+
+/* ciemny motyw - klasa dodawana do body w script.js */
+body.ciemny {
+    background-color: #1a1a1a;
+    color: #e6e6e6;
+}
+
+.ciemny header {
+    background-color: #1f4468;
+}
+
+.ciemny section {
+    background-color: #262626;
+    border-color: #444444;
+}
+
+.ciemny article {
+    background-color: #30363d;
+}
+
+.ciemny h2,
+.ciemny main a {
+    color: #8fc1ee;
+}
+
+.ciemny time,
+.ciemny footer {
+    color: #bbbbbb;
+}
+
+.ciemny #filtr {
+    background-color: #1a1a1a;
+    color: #e6e6e6;
+}
